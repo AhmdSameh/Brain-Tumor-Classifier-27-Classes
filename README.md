@@ -25,6 +25,8 @@ An advanced Deep Learning project utilizing Convolutional Neural Networks (CNN) 
 * `Model/`: The trained model file (.keras format).
 * `Visualizations/`: Confusion Matrix and sample predictions.
 
+## تم فصل ملفات النموذج في رابط خارجي (Google Drive) لضمان سهولة التحميل، بينما يتوفر الكود المصدري كاملاً والرسوم البيانية للتحليل التقني على GitHub. 
+
 ---
 **Developed for:** Portfolio showcase on Mostaql.com
 **Note:** This is a decision-support tool and not a substitute for professional medical diagnosis.
