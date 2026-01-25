@@ -28,3 +28,7 @@ An advanced Deep Learning project utilizing Convolutional Neural Networks (CNN) 
 ---
 **Developed for:** Portfolio showcase on Mostaql.com
 **Note:** This is a decision-support tool and not a substitute for professional medical diagnosis.
+
+**Download Trained Model:
+*In Keras:https://drive.google.com/file/d/1YITkL-tBMJ1eKyPq33pL51LAcGsKxOjR/view?usp=sharing
+*In h5:https://drive.google.com/file/d/1ajHqa9cUMxaYZzuMVCVsZ-DVldWKMP6A/view?usp=sharing
