@@ -10,7 +10,7 @@ An advanced Deep Learning project utilizing Convolutional Neural Networks (CNN) 
 ---
 
 ## Key Features | المميزات الرئيسية
-* **Multi-class Classification:** Supports 27 different tumor types (Glioma, Meningioma, Pituitary, etc.).
+* **Multi-class Classification:** Supports 27 different categories (Glioma, Meningioma, Pituitary, etc.).
 * **High Accuracy:** 93% accuracy on the validation set.
 * **Optimized Architecture:** Custom CNN with Batch Normalization and Global Average Pooling for stability.
 * **Medical Insight:** Visualized using Confusion Matrix to ensure precision across all classes.
